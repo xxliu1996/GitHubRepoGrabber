@@ -1,5 +1,157 @@
 [
   {
+    "date": "2026-12-05",
+    "theme": "ai-agent",
+    "theme_title": "AI / Agent",
+    "title": "GitHub 周报：AI / Agent（2026-11-29 – 2026-12-06）",
+    "count": 10,
+    "slug": "2026-12-05-ai-agent",
+    "picks": [
+      {
+        "name": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "name": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      {
+        "name": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl"
+      },
+      {
+        "name": "cathrynlavery/diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design"
+      },
+      {
+        "name": "zhouxiaoka/autoclip",
+        "url": "https://github.com/zhouxiaoka/autoclip"
+      },
+      {
+        "name": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "url": "https://github.com/jingyaogong/minimind"
+      },
+      {
+        "name": "n8n-io/nod",
+        "url": "https://github.com/n8n-io/nod"
+      },
+      {
+        "name": "Tracer-Cloud/opensre",
+        "url": "https://github.com/Tracer-Cloud/opensre"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "ar-vr",
+    "theme_title": "AR / VR",
+    "title": "GitHub 周报：AR / VR（2026-11-29 – 2026-12-06）",
+    "count": 6,
+    "slug": "2026-12-05-ar-vr",
+    "picks": [
+      {
+        "name": "google/three-live",
+        "url": "https://github.com/google/three-live"
+      },
+      {
+        "name": "playcanvas/engine",
+        "url": "https://github.com/playcanvas/engine"
+      },
+      {
+        "name": "alvr-org/ALVR",
+        "url": "https://github.com/alvr-org/ALVR"
+      },
+      {
+        "name": "google/model-viewer",
+        "url": "https://github.com/google/model-viewer"
+      },
+      {
+        "name": "wayvr-org/wayvr",
+        "url": "https://github.com/wayvr-org/wayvr"
+      },
+      {
+        "name": "praydog/REFramework",
+        "url": "https://github.com/praydog/REFramework"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "robotics",
+    "theme_title": "机器人",
+    "title": "GitHub 周报：机器人（2026-11-29 – 2026-12-06）",
+    "count": 6,
+    "slug": "2026-12-05-robotics",
+    "picks": [
+      {
+        "name": "commaai/openpilot",
+        "url": "https://github.com/commaai/openpilot"
+      },
+      {
+        "name": "makerspet/oomwoo",
+        "url": "https://github.com/makerspet/oomwoo"
+      },
+      {
+        "name": "RLinf/RLinf",
+        "url": "https://github.com/RLinf/RLinf"
+      },
+      {
+        "name": "newton-physics/newton",
+        "url": "https://github.com/newton-physics/newton"
+      },
+      {
+        "name": "google-deepmind/mujoco",
+        "url": "https://github.com/google-deepmind/mujoco"
+      },
+      {
+        "name": "AtsushiSakai/PythonRobotics",
+        "url": "https://github.com/AtsushiSakai/PythonRobotics"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "smart-glasses",
+    "theme_title": "AI 智能眼镜",
+    "title": "GitHub 周报：AI 智能眼镜（2026-11-29 – 2026-12-06）",
+    "count": 6,
+    "slug": "2026-12-05-smart-glasses",
+    "picks": [
+      {
+        "name": "BasedHardware/omi",
+        "url": "https://github.com/BasedHardware/omi"
+      },
+      {
+        "name": "Mentra-Community/MentraOS",
+        "url": "https://github.com/Mentra-Community/MentraOS"
+      },
+      {
+        "name": "DresdenGman/QuietFrame",
+        "url": "https://github.com/DresdenGman/QuietFrame"
+      },
+      {
+        "name": "macedonga/visor",
+        "url": "https://github.com/macedonga/visor"
+      },
+      {
+        "name": "straff2002/OpenGlasses",
+        "url": "https://github.com/straff2002/OpenGlasses"
+      },
+      {
+        "name": "brilliantlabsAR/halo-firmware",
+        "url": "https://github.com/brilliantlabsAR/halo-firmware"
+      }
+    ]
+  },
+  {
     "date": "2026-11-14",
     "theme": "ai-agent",
     "theme_title": "AI / Agent",
