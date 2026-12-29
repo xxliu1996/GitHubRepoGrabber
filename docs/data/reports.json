@@ -1,5 +1,157 @@
 [
   {
+    "date": "2026-12-28",
+    "theme": "ai-agent",
+    "theme_title": "AI / Agent",
+    "title": "GitHub 周报：AI / Agent（2026-12-22 – 2026-12-29）",
+    "count": 10,
+    "slug": "2026-12-28-ai-agent",
+    "picks": [
+      {
+        "name": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "name": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      {
+        "name": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach"
+      },
+      {
+        "name": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading"
+      },
+      {
+        "name": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU"
+      },
+      {
+        "name": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review"
+      },
+      {
+        "name": "thisnick/agent-wechat",
+        "url": "https://github.com/thisnick/agent-wechat"
+      },
+      {
+        "name": "earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "ar-vr",
+    "theme_title": "AR / VR",
+    "title": "GitHub 周报：AR / VR（2026-12-22 – 2026-12-29）",
+    "count": 6,
+    "slug": "2026-12-28-ar-vr",
+    "picks": [
+      {
+        "name": "google/three-live",
+        "url": "https://github.com/google/three-live"
+      },
+      {
+        "name": "Besty0728/Unity-Skills",
+        "url": "https://github.com/Besty0728/Unity-Skills"
+      },
+      {
+        "name": "playcanvas/engine",
+        "url": "https://github.com/playcanvas/engine"
+      },
+      {
+        "name": "alvr-org/ALVR",
+        "url": "https://github.com/alvr-org/ALVR"
+      },
+      {
+        "name": "google/model-viewer",
+        "url": "https://github.com/google/model-viewer"
+      },
+      {
+        "name": "natpoh/diablo2-vr-port",
+        "url": "https://github.com/natpoh/diablo2-vr-port"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "robotics",
+    "theme_title": "机器人",
+    "title": "GitHub 周报：机器人（2026-12-22 – 2026-12-29）",
+    "count": 6,
+    "slug": "2026-12-28-robotics",
+    "picks": [
+      {
+        "name": "makerspet/oomwoo",
+        "url": "https://github.com/makerspet/oomwoo"
+      },
+      {
+        "name": "dexmal/opendm",
+        "url": "https://github.com/dexmal/opendm"
+      },
+      {
+        "name": "RLinf/RLinf",
+        "url": "https://github.com/RLinf/RLinf"
+      },
+      {
+        "name": "PhyAgentOS/PhyAgentOS-core",
+        "url": "https://github.com/PhyAgentOS/PhyAgentOS-core"
+      },
+      {
+        "name": "google-deepmind/mujoco",
+        "url": "https://github.com/google-deepmind/mujoco"
+      },
+      {
+        "name": "commaai/openpilot",
+        "url": "https://github.com/commaai/openpilot"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "smart-glasses",
+    "theme_title": "AI 智能眼镜",
+    "title": "GitHub 周报：AI 智能眼镜（2026-12-22 – 2026-12-29）",
+    "count": 6,
+    "slug": "2026-12-28-smart-glasses",
+    "picks": [
+      {
+        "name": "Mentra-Community/MentraOS",
+        "url": "https://github.com/Mentra-Community/MentraOS"
+      },
+      {
+        "name": "DresdenGman/QuietFrame",
+        "url": "https://github.com/DresdenGman/QuietFrame"
+      },
+      {
+        "name": "macedonga/visor",
+        "url": "https://github.com/macedonga/visor"
+      },
+      {
+        "name": "rayl15/OpenVision",
+        "url": "https://github.com/rayl15/OpenVision"
+      },
+      {
+        "name": "zjunlp/LightMem-Omni",
+        "url": "https://github.com/zjunlp/LightMem-Omni"
+      },
+      {
+        "name": "pocket-xr/pocket-xr",
+        "url": "https://github.com/pocket-xr/pocket-xr"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "theme": "ai-agent",
     "theme_title": "AI / Agent",
